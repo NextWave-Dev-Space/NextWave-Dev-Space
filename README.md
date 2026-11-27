@@ -1,6 +1,6 @@
 # Yujin Seo's Github
 
-Backend developer working with Java/Spring Boot, relational databases (MySQL, PostgreSQL) and Docker, with a foundation in C++.
+Backend developer working with Java/Spring Boot, relational databases (MySQL, PostgreSQL) and Docker.
 
 ---
 
