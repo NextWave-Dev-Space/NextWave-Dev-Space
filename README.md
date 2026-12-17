@@ -1,4 +1,4 @@
-# Yujin Seo's Github
+# Nextwave's Github
 
 Backend developer working with Java/Spring Boot, relational databases (MySQL, PostgreSQL) and Docker.
 
